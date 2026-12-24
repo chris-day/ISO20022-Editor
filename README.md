@@ -7,4 +7,4 @@ ISO 20022 Editor 2.8.0 provides an integrated environment for exploring, analysi
 
 The Editor includes a live MDR Part 1 completeness dashboard, validation, gap identification, draft recovery and promotion to Provisionally Registered at 100% coverage. It generates illustrated HTML and Markdown reports with use-case, activity, sequence and communication diagrams. Version 2.5.0 introduced Business Process creation and interactive Business Component and Metamodel class diagrams, including inheritance, associations, multiplicities, navigation, zoom and SVG/PNG export. Available for Windows, Linux and macOS.
 
-Includes the ISO20022_corpus_draft_v2.2.0.iso20022
+Includes the ISO20022_corpus_draft_v2.4.0.iso20022
