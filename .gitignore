@@ -30,3 +30,5 @@ Help/
 /.cache/
 /verification/
 __pycache__/
+# Codex Helper
+helper.txt
