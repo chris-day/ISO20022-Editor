@@ -15,7 +15,7 @@ python3.14 -m venv .venv
 .venv/bin/zensical serve --dev-addr 127.0.0.1:8000
 ```
 
-Open [the preview](http://127.0.0.1:8000/ISO20022-Editor/). Stop the server with Ctrl+C. The native [llmstxt implementation](https://zensical.org/docs/compatibility/mkdocs/plugins/#llmstxt) uses the public Pages URL for the absolute Markdown links in `site/llms.txt`. The checker verifies those links against local files before publication. See [llmstxt output conventions](https://pawamoy.github.io/mkdocs-llmstxt/). No additional plugin, preprocess hook or aggregated copy is needed.
+Open [the preview](http://127.0.0.1:8000/). Stop the server with Ctrl+C. The native [llmstxt implementation](https://zensical.org/docs/compatibility/mkdocs/plugins/#llmstxt) uses the public Pages URL for the absolute Markdown links in `site/llms.txt`. The checker verifies those links against local files before publication. See [llmstxt output conventions](https://pawamoy.github.io/mkdocs-llmstxt/). No additional plugin, preprocess hook or aggregated copy is needed.
 
 For browser verification after building, run the following in the same environment.
 
@@ -60,12 +60,12 @@ Pages, scripts, styles, diagrams, favicon, search index and worker use the site 
 
 ## Hosting and rollback
 
-GitHub Pages is configured for GitHub Actions at [the project URL](https://chris-day.github.io/ISO20022-Editor/) with enforced HTTPS and no custom domain. The URL still returned HTTP 404 before the first deployment. Keep the case-sensitive `/ISO20022-Editor/` prefix in `site_url`.
+GitHub Actions deploys the manual to [iso20022.perdl.com](https://iso20022.perdl.com/) on GitHub Pages. Set `site_url` to the HTTPS domain root with a trailing slash. The local preview also serves pages from the root.
 
 The [workflow](.github/workflows/documentation.yml) automatically publishes every push to `main` that passes the build and verification checks. Pull requests run the checks only. The build uploads the verified site as a Pages artifact. A separate deployment job depends on the successful build and uses the `github-pages` environment. Only this job receives Pages write and OIDC permissions.
 
 To republish manually, open **Actions → Documentation → Run workflow**, select **main** and check **Publish the verified site to GitHub Pages from main**. Leaving the box unchecked runs verification only.
 
-After deployment, check the project URL, the illustrated PDF, search, consent and [llms.txt](https://chris-day.github.io/ISO20022-Editor/llms.txt). Follow a Markdown link and confirm it stays under the project prefix.
+After deployment, check the project URL, the illustrated PDF, search, consent and [llms.txt](https://iso20022.perdl.com/llms.txt). Follow a Markdown link and confirm it opens on the custom domain without a repository prefix.
 
 To roll back a published update, revert the unwanted changes through review. The restored revision deploys automatically when it reaches `main` and passes verification. To undo the initial migration, compare against pre-migration revision `772ff818a94ccb04de322521ede8605174d206b2` and preserve unrelated changes. Reverting the workflow does not withdraw a published site. Unpublish separately with hosting approval if necessary. The original distribution help remains available in the linked release.

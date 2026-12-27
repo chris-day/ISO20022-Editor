@@ -1,7 +1,7 @@
 [project]
 site_name = "ISO 20022 Editor"
 site_description = "Illustrated manual for ISO 20022 Editor 2.10.0. Explore repositories, edit business processes and verify MDR Part 1 reports."
-site_url = "https://chris-day.github.io/ISO20022-Editor/"
+site_url = "https://iso20022.perdl.com/"
 repo_url = "https://github.com/chris-day/ISO20022-Editor"
 copyright = 'ISO 20022 Editor · <a href="https://github.com/chris-day/ISO20022-Editor/blob/main/LICENSE">CC BY-NC 4.0</a> · <a href="#__consent">Change cookie settings</a>'
 nav = [
