@@ -10,9 +10,9 @@ Double-click a row to inspect the sending side. Use Inspect receive for the part
 
 Embedded source flow and Native source flow show the original Sirius transaction where available. The review reflects the working draft. After saving a new model copy, open it to see applied changes in the source views.
 
-![The practice delivery follows sequence 1 from Applicant to Bank. The final column contains the message definition ID.](images/flow.png)
+![The practice flow has one delivery from Bank to Resident.](images/flow.png)
 
-*The practice delivery follows sequence 1 from Applicant to Bank. The final column contains the message definition ID.*
+*The practice flow has one delivery from Bank to Resident.*
 
 ## Related topics
 

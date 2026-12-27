@@ -113,7 +113,7 @@
     "LICENSE"
   ],
   "sha256": {
-    "Help/UserManual.pdf": "10488d795ac36fd8d0167a093228b1f8ff66e0b72d88cdd963f33f23428d750e",
+    "Help/UserManual.pdf": "f566e47672d2510d618a7bab72b780fc3453e478c16c593f084aa0a61a35c7ae",
     "Help/guide.html": "2e9cdb1d4dd99a9f3cfb9e97f939ce66bc79e4954999d4d36385d50cab6233c1",
     "Help/images/BusinessProcess.png": "c8c843d20bff815cceeaa248907e60be1a60bcb49a71fb712dbcce1e577624ab",
     "Help/images/BusinessRole.png": "aa7186d9c5dd68c3490cff156dc106f195fc2179c7dbdeca92bb3b7556b5548d",
@@ -146,5 +146,103 @@
     "Help/images/usecase.png": "bc84da8ce88b1600e0d0887bd467acb7bd70fbc6893761136ccb04a73d69d433",
     "Help/index.html": "f1e67fdb515c19e77dab6f18ea4d484bbe2e1a50311ade123172a8844fcc4cb7",
     "favicon.png": "700ac014ff753785547d3702dd40b34bea895e8d0fbcaead1f6e004d0117050f"
+  },
+  "pdf_figures": {
+    "images/details.png": {
+      "page": 8,
+      "sha256": "b1af28a58c73c423333a5e2e755c0cfdbd4dc8e36a16f9cf60a1d6e3fc88bf5d"
+    },
+    "images/components.png": {
+      "page": 10,
+      "sha256": "7025a5244f4d7e1a33226f0ae97072aade6f13875d75a1500f0022dd9b8d030c"
+    },
+    "images/metamodel.png": {
+      "page": 11,
+      "sha256": "32b5dad1d80bf7bf806b28ee00f891e0140437314c5830d2d72dee4b567478c1"
+    },
+    "images/processes.png": {
+      "page": 15,
+      "sha256": "ee1c40cdcffafebf46a2eeb28b36e4a489e3a4c0ca9bea961a3e2f482a3bb3d1"
+    },
+    "images/BusinessProcess.png": {
+      "page": 17,
+      "sha256": "e4a1a00b0c4142ef2f8db0680c08280b8b5a39ef95da18c1cd237487b8e94d64"
+    },
+    "images/BusinessRole.png": {
+      "page": 19,
+      "sha256": "c3b04f7dbfe527a880359cbc5feb0df1395c95f6c726595689e72b5540b39549"
+    },
+    "images/BusinessTransaction.png": {
+      "page": 21,
+      "sha256": "5ccd7e11f06590e2d35d04e262fd7db2e370f8318684667914bb2e87d8acd9d2"
+    },
+    "images/Participant.png": {
+      "page": 23,
+      "sha256": "3b3d95ee44891ae960792e14eed284c15de66fded0890b170f8a12586305a3ab"
+    },
+    "images/MessageTransmission.png": {
+      "page": 25,
+      "sha256": "8004b057eacbde0fd1edc5b3b12a31c0389c8bcf1d0a2af07d1118eb933bd9e2"
+    },
+    "images/MessageChoreography.png": {
+      "page": 27,
+      "sha256": "83c85b806c7da2afd4bd68fab06208fe58dc2b87b0e1edfbe9d662ae5c2180eb"
+    },
+    "images/MessageTransportMode.png": {
+      "page": 29,
+      "sha256": "8543f9889edcee4aa47a01d1a78f120ffa0f25be18de32abcbb55098c61617b5"
+    },
+    "images/references.png": {
+      "page": 30,
+      "sha256": "d079e4507b7647c5cbdfe06fe0ad22d62166dd7ac860e8123524f6a713a41685"
+    },
+    "images/coverage.png": {
+      "page": 31,
+      "sha256": "8a988d3bbd113e423180fd32eec0d55b57449da22295fcccb387f31226dcde7a"
+    },
+    "images/editing.png": {
+      "page": 32,
+      "sha256": "c7d0b3463ed49392861523e007102895b496ee35571bd8c0e38092b2a69ec8ee"
+    },
+    "images/drafts.png": {
+      "page": 33,
+      "sha256": "eb26c11dbe723cf95c9768c442e8c0c13404925397c497e46440f016e1c7f5b9"
+    },
+    "images/promotion.png": {
+      "page": 34,
+      "sha256": "397990bd80086b1ad50c1454cb552e0742f7a2c3df3ebe64994ddab1b607a19a"
+    },
+    "images/flow.png": {
+      "page": 35,
+      "sha256": "57652edbb6380c42a3a93b8451cfce58e78c8ce71de917cab0ba3a2fc6c6eaf5"
+    },
+    "images/usecase.png": {
+      "page": 37,
+      "sha256": "a9f694e6ee4b0f1bca39dba338008094c80c07ba452f8ba2bdef8b6662d82ced"
+    },
+    "images/activity.png": {
+      "page": 38,
+      "sha256": "46de8e7fce46851530d172b92dc21e88297963923af5ae604c45934a9fb32b7c"
+    },
+    "images/sequence.png": {
+      "page": 39,
+      "sha256": "756d53cc22ddbb8f16586e8ee45cfd6a520562f318cc8a9839aa2e309cf298e7"
+    },
+    "images/communication.png": {
+      "page": 40,
+      "sha256": "a6103890df049a5fcca45964b1676170d4c66ef55bf38eb59b6a2486e49ab92f"
+    },
+    "images/picto.png": {
+      "page": 41,
+      "sha256": "980b6bf1a0762ba85c8c02bc7be41de9846188ed6c5cd4c34818442d349fd69f"
+    },
+    "images/reports.png": {
+      "page": 42,
+      "sha256": "6b61f31d1e70ee56f0d39683b7e8c46625c5bd72ee686825207a4f7102dff260"
+    },
+    "images/recovery.png": {
+      "page": 44,
+      "sha256": "cda96aa1a10d82440c344a12573e1286b36bd4e0d1074ad0f538e18b93549737"
+    }
   }
 }

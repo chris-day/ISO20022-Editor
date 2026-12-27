@@ -4,9 +4,9 @@ Select a Business Transaction and choose Sequence · PlantUML. Participant lifel
 
 If an endpoint cannot be resolved the diagram reports a problem instead of guessing a direction. Open Flow… in the review and inspect the corresponding send and receive entries. Verify that both participants belong to the transaction.
 
-![After rejection at step 3, the owner sends a new request at step 4. This is the demo scenario, separate from the practice draft.](images/sequence.png)
+![Bank sends the statement first. Resident returns regulatory information at step 2 and supporting documents at step 4.](images/sequence.png)
 
-*After rejection at step 3, the owner sends a new request at step 4. This is the demo scenario, separate from the practice draft.*
+*Bank sends the statement first. Resident returns regulatory information at step 2 and supporting documents at step 4.*
 
 ## Related topics
 

@@ -2,7 +2,7 @@
 
 ## Trace a Business Process
 
-Select a Business Process and open Data Mapping & Lineage. Expand an included or extended process to follow its own transactions. For example, start at BankAccountManagement and expand AccountOpening, then Straight opening process. Expand participants to see recorded roles, or follow a transmission or choreography to its linked message definitions and fields. A parent can have no direct transactions while its children have several. Select a box to inspect Details. Missing links are never inferred from names.
+Select Credit Entry and open Data Mapping & Lineage. Expand Credit Entry Through Current Account and its reporting transaction. Expand Bank to inspect the recorded role. Follow BankToCustomerStatement to camt.053.001.14 and expand the message fields. A parent can have no direct transactions while its children have several. Select any box to inspect Details.
 
 ## Trace a message field
 

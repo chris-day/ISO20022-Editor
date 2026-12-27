@@ -14,13 +14,13 @@ The definition collection is unordered. Sort display changes the list presentati
 
 The choreography records definition membership. The ordered transmissions determine the exchange sequence.
 
-1. Right-click Message Choreographies → Add child → Message Choreography…. Enter OpeningExchange.
+1. Right-click Message Choreographies → Add child → Message Choreography…. Enter StatementExchange.
 
-2. Describe the group as “The message definition used to request account opening.” Choose Add… in Message definitions and select acmt.007.001.02.
+2. Describe the group as “The message definition used to report the credit.” Choose Add… in Message definitions and select camt.053.001.14.
 
-3. Use Open definition if needed to check AccountOpeningRequestV02. Return to the form. Verify that the sequence lists OpeningRequest at position 1. Choose Save Draft.
+3. Use Open definition if needed to check BankToCustomerStatementV14. Return to the form. Verify that the sequence lists BankToCustomerStatement at position 1. Choose Save Draft.
 
-**Check your work.** Reopen OpeningExchange. Its definition list should contain one entry. Sort display will not change the transaction order.
+**Check your work.** Reopen StatementExchange. Its definition list should contain one entry. Sort display will not change the transaction order.
 
 ![Membership is editable. The transaction sequence at the bottom is read-only.](images/MessageChoreography.png)
 

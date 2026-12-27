@@ -16,15 +16,15 @@ Expand Subtransactions (optional) to choose eligible child transactions. A trans
 
 ## Worked example 3 of 7 · Create the exchange
 
-A transaction holds the participants and the ordered deliveries. Start with a mode that already exists in the demo.
+For this exercise, choose Bulk Mode from the corpus. Make a private copy in step 7.
 
-1. Under AccountOpeningPractice, right-click Business Transactions. Choose Add child → Business Transaction…. Enter SubmitOpeningRequest.
+1. Under CreditEntryPractice, right-click Business Transactions. Choose Add child → Business Transaction…. Enter ReportCurrentAccountCredit.
 
-2. Set Definition to “The applicant delivers the opening request to the bank.” Under Message transport mode choose Choose…, filter for Active Mode and select it.
+2. Set Definition to “The bank sends the resident a statement.” Under Message transport mode choose Choose…, filter for Bulk Mode and select it.
 
 3. Leave Subtransactions empty and choose Save Draft. This example uses a single transaction. The mode will be customised in step 7.
 
-**Check your work.** Expand SubmitOpeningRequest. Look for Participants, Message Transmissions, Message Choreographies and Message Transport Mode.
+**Check your work.** Expand ReportCurrentAccountCredit. Look for Participants, Message Transmissions, Message Choreographies and Message Transport Mode.
 
 ![The transaction starts with zero participants and transmissions. Both will be added next.](images/BusinessTransaction.png)
 

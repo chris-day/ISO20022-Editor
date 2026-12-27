@@ -6,9 +6,9 @@ Included and extended processes appear as linked use cases when those references
 
 Use the separate Sirius Use Case Diagram when offered. In a Part 1 report the use-case figure introduces the process before its transaction sections.
 
-![The AccountOpening demo links AccountOwner and AccountServicer through participant traces.](images/usecase.png)
+![Credit Entry includes the current-account and transit-account processes. Both involve the resident and the bank.](images/usecase.png)
 
-*The AccountOpening demo links AccountOwner and AccountServicer through participant traces.*
+*Credit Entry includes the current-account and transit-account processes. Both involve the resident and the bank.*
 
 ## Related topics
 

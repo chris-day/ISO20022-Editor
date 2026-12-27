@@ -12,15 +12,15 @@ Expand Link transaction participants when offered. Check only the intended entri
 
 ## Worked example 2 of 7 · Define the two responsibilities
 
-The applicant requests an account and the institution handles the request. Record these as two distinct roles under AccountOpeningPractice.
+Define who reports the credit and who receives the statement. Give each responsibility a role under CreditEntryPractice.
 
-1. Right-click Business Roles inside the new process. Choose Add child → Business Role…. Enter OpeningRequester and define it as “The party asking for an account.”
+1. Right-click Business Roles inside the new process. Choose Add child → Business Role…. Enter ReportingBank and define it as “The institution reporting the credit.”
 
-2. Use “An individual applying for a current account.” as the example. Leave participant links empty for now. Choose Save & Add Another.
+2. Use “A bank servicing a current account.” as the example. Leave participant links empty for now. Choose Save & Add Another.
 
-3. Name the second role OpeningProvider. Enter “The institution receiving the request.” Choose Save Draft.
+3. Name the second role StatementRecipient. Enter “The resident who receives the statement.” Choose Save Draft.
 
-**Check your work.** Expand Business Roles. Both rows should belong to AccountOpeningPractice. If a role is traced from another process, check which folder you used.
+**Check your work.** Expand Business Roles. Both rows should belong to CreditEntryPractice. If a role is traced from another process, check which folder you used.
 
 ![The first role describes a responsibility. A named participant will take that role in step 4.](images/BusinessRole.png)
 
@@ -30,7 +30,7 @@ The applicant requests an account and the institution handles the request. Recor
 
 ## Related topics
 
-- [Walkthrough · add a missing role](practice.md)
+- [Walkthrough · Credit Entry](practice.md)
 - [Participants and occurrence bounds](Participant.md)
 - [Use-case diagrams](usecase.md)
 - [Next exercise · Create the exchange](BusinessTransaction.md)

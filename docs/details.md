@@ -14,9 +14,9 @@ Select a relationship row to copy its label. Activate a link to navigate. Copy o
 
 Details displays repository values. Select a Business Process for MDR Part 1 — review and edit…. Use an owning folder in Model Explorer to open a focused form.
 
-![The AccountClosing summary links to its owning repository and opens the Part 1 review.](images/details.png)
+![Credit Entry in Details. Use the review button to inspect the recorded process.](images/details.png)
 
-*The AccountClosing summary links to its owning repository and opens the Part 1 review.*
+*Credit Entry in Details. Use the review button to inspect the recorded process.*
 
 ## Related topics
 

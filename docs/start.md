@@ -26,11 +26,11 @@ Choose Help → ISO 20022 in Eclipse Help for the indexed book. Explore its six 
 
 ## Try all seven forms
 
-Start at Create a Business Process. Follow the numbered worked examples through the transport mode, then verify the delivery in Flow…. Use a copy of the demo repository. The separate AccountClosing walkthrough covers a role on an existing process.
+Open a working copy of ISO20022_corpus_draft_v2.4.0.iso20022 from models.zip. Start with the [Credit Entry walkthrough](practice.md). The seven forms then show how to recreate its first delivery in a separate draft.
 
 ## Related topics
 
 - [Open and switch repositories](repository.md)
-- [Walkthrough · add a missing role](practice.md)
+- [Walkthrough · Credit Entry](practice.md)
 - [Keyboard and accessibility](shortcuts.md)
 - [Start the seven-form exercise](BusinessProcess.md)

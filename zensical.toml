@@ -12,7 +12,7 @@ nav = [
   { "Getting started" = [
     { "Start here" = "start.md" },
     { "Open and switch repositories" = "repository.md" },
-    { "Walkthrough · add a missing role" = "practice.md" },
+    { "Walkthrough · Credit Entry" = "practice.md" },
     { "Keyboard and accessibility" = "shortcuts.md" },
   ] },
   { "Explore the model" = [

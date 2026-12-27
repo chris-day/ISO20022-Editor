@@ -6,9 +6,9 @@ Search by exact sequence number or part of a message name. Combine Sender and Re
 
 Choose Complete or Pages of 20, then Export SVG + PNG. Both include every delivery even when filtered. Each page repeats the network, totals and column headings.
 
-![The AccountOpening demo uses one link for six numbered deliveries. Read the columns to check who sent each message.](images/communication.png)
+![Five deliveries share one connection. Bank sends three and receives two. Resident sends two and receives three.](images/communication.png)
 
-*The AccountOpening demo uses one link for six numbered deliveries. Read the columns to check who sent each message.*
+*Five deliveries share one connection. Bank sends three and receives two. Resident sends two and receives three.*
 
 ## Related topics
 

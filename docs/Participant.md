@@ -16,21 +16,21 @@ Inspect Participants and Their Roles or Participant Trace Coverage. A missing ro
 
 ## Worked example 4 of 7 · Assign the two participants
 
-Create one sender and one receiver. Each participant has a role and belongs to SubmitOpeningRequest.
+Create one sender and one receiver. Each participant has a role and belongs to ReportCurrentAccountCredit.
 
-1. Right-click Participants → Add child → Participant…. Name the sender Applicant and describe the customer who submits the request.
+1. Right-click Participants → Add child → Participant…. Name the sender Bank. Enter “The bank that reports the credit.”
 
-2. Choose OpeningRequester under Business role. Check the AccountOpeningPractice owner. Set both occurrence bounds to 1 and leave Unbounded clear. Choose Save & Add Another.
+2. Choose ReportingBank under Business role. Check the CreditEntryPractice owner. Set both occurrence bounds to 1 and leave Unbounded clear. Choose Save & Add Another.
 
-3. Name the receiver Bank. Choose OpeningProvider, enter 1 for both bounds, then choose Save Draft.
+3. Name the receiver Resident. Enter “The resident receiving the statement.” Choose StatementRecipient, enter 1 for both bounds, then choose Save Draft.
 
-**Check your work.** The Participants folder should show Applicant and Bank. Verify their respective roles before creating the transmission.
+**Check your work.** Verify that Bank maps to ReportingBank and Resident to StatementRecipient in the practice transaction.
 
-![A minimum and maximum of 1 means the applicant participates exactly once.](images/Participant.png)
+![With both bounds set to 1, Bank participates exactly once.](images/Participant.png)
 
-*A minimum and maximum of 1 means the applicant participates exactly once.*
+*With both bounds set to 1, Bank participates exactly once.*
 
-**Next** · [Worked example 5 of 7 · Route the opening request](MessageTransmission.md)
+**Next** · [Worked example 5 of 7 · Route the statement](MessageTransmission.md)
 
 ## Related topics
 

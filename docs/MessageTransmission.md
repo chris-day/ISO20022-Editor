@@ -14,21 +14,21 @@ Use Add… under Message definitions to find a definition by identifier or versi
 
 One transmission to multiple receivers produces multiple deliveries with a shared sequence number. Save Draft and open Flow… or Sequence · PlantUML to check the result. To reverse the direction, correct the sender and receiver links.
 
-## Worked example 5 of 7 · Route the opening request
+## Worked example 5 of 7 · Route the statement
 
 Make the direction explicit. A name or a message identifier alone cannot identify the sender.
 
-1. Under SubmitOpeningRequest choose Message Transmissions → Add child → Message Transmission…. Name it OpeningRequest. Enter “Request to open a current account.” as the message type description.
+1. Under ReportCurrentAccountCredit choose Message Transmissions → Add child → Message Transmission…. Name it BankToCustomerStatement. Enter “The bank reports the incoming payment.” as Definition and “Statement reporting a credit.” as Message Type Description.
 
-2. Keep sequence 1. Choose Applicant as Sender and add Bank under Receivers.
+2. Keep sequence 1. Choose Bank as Sender and add Resident under Receivers.
 
-3. Under Message definitions choose Add… and select acmt.007.001.02 (AccountOpeningRequestV02). Save Draft.
+3. Under Message definitions choose Add… and select camt.053.001.14 (BankToCustomerStatementV14). Save Draft.
 
-**Check your work.** The route preview should read “1. Applicant → Bank”. If reversed, edit the two endpoint links.
+**Check your work.** The route preview should read “1. Bank → Resident”. If reversed, edit the two endpoint links.
 
-![The selected message is a demo version. Use the version appropriate to your own repository.](images/MessageTransmission.png)
+![Use the version linked to the first recorded transmission, BankToCustomerStatementV14.](images/MessageTransmission.png)
 
-*The selected message is a demo version. Use the version appropriate to your own repository.*
+*Use the version linked to the first recorded transmission, BankToCustomerStatementV14.*
 
 **Next** · [Worked example 6 of 7 · Link the message definition](MessageChoreography.md)
 

@@ -26,7 +26,7 @@ Use **Draft HTML…** to discuss gaps. After saving the complete work, choose **
 
 ## AccountOpening in the sample repository
 
-These exports illustrate a process and one of its transactions. Their content comes from a disposable verification fixture.
+These four exports show a separate AccountOpening test case with six transmissions. For the Credit Entry walkthrough, see the [current-account sequence](sequence.md) and [communication diagram](communication.md).
 
 ![AccountOwner and AccountServicer participate in AccountOpening.](images/use-case.svg)
 

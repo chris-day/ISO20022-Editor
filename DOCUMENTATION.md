@@ -38,13 +38,17 @@ The [manifest](scripts/migration.json) maps each source, article ID, PDF page ra
 | --- | --- |
 | README.md | Keep a short introduction and links at root. Retain feature history, model and platform information on the home page and topic pages. |
 | Help/UserManual.pdf | Keep a byte-identical download. Adapt the cover and contents to the home page and navigation. Combine form references with the corresponding worked pages. Combine pages 43–44 under recovery. |
-| Help/guide.html | Use the matching 35 articles as structured text for the PDF conversion. Retain headings, steps, captions, checks and cross-links. Keep the source ID spelling in each filename. |
+| Help/guide.html | Use the 35 articles for structure and the revised PDF for the current examples. Retain headings, steps, captions, checks and cross-links. Keep the source ID spelling in each filename. |
 | Help/index.html | Convert the quick guide, decision table and diagram gallery to guide.md. |
-| Help/images | Preserve all 24 PNGs and five SVGs unchanged. The PNG pixels match all PDF raster objects. |
+| Help/images | Keep five matching PNGs and all five SVGs. Replace the other 19 PNGs with images extracted from the revised PDF at the same paths. |
 | Supplied favicon.png | Copy to assets/images/favicon.png and use for the tab icon and header. |
 | LICENSE | Keep the canonical CC BY-NC 4.0 terms at root and link them in the footer. No separate copyright holder or year was asserted. |
 
-The ignored Help tree matched all 32 entries of the [2.10.0 Help archive](https://github.com/chris-day/ISO20022-Editor/releases/download/2.10.0/ISO20022Editor-2.10.0-Help.zip) byte for byte. Archive SHA-256 is `5c1955f0f07d0613a628af03f0ed736e54851cac0df6e9e5b41c8e408b2f7b85`. For a source audit, unpack it at the root of a clean checkout and rerun the checker. It also works without the ignored source. The HTML supplied related topics and the PDF added the page 44 zero-missing check. The cover's vector example is expressed in text and retained in the PDF. The [release](https://github.com/chris-day/ISO20022-Editor/releases/tag/2.10.0) models archive contains the practice file and the README corpus. Model data and binaries stay in releases.
+The original ignored Help tree matched all 32 entries of the [2.10.0 Help archive](https://github.com/chris-day/ISO20022-Editor/releases/download/2.10.0/ISO20022Editor-2.10.0-Help.zip) byte for byte. Archive SHA-256 is `5c1955f0f07d0613a628af03f0ed736e54851cac0df6e9e5b41c8e408b2f7b85`.
+
+The revised 45-page PDF still identifies itself as 2.10.0. It replaces the AccountClosing walkthrough and account-opening exercises with Credit Entry. The separate SVG gallery from the desktop quick guide retains its original AccountOpening example. For a source audit, use the original archive for the HTML and images and the current `docs/UserManual.pdf` for `Help/UserManual.pdf`. The checker can also run without the ignored Help directory. The manifest records original Help checksums under `sha256` and the page and published image checksum for each PDF illustration under `pdf_figures`.
+
+The HTML supplied related topics and the PDF added the page 44 zero-missing check. The cover's vector example is expressed in text and retained in the PDF. The [release](https://github.com/chris-day/ISO20022-Editor/releases/tag/2.10.0) models archive contains the practice file and the README corpus. Model data and binaries stay in releases.
 
 The old inline styles, repeated running headers, printed page controls and in-document navigation were replaced with theme navigation, search and topic links. Desktop commands still describe the application. There was no site configuration, previous plugin stack, deployed page path, redirect, local wiki, private draft, filename collision or application test suite. The wiki feature was enabled but its Git endpoint returned repository not found and the web route redirected to the accessible project. This indicates an uninitialized wiki, with no authentication challenge or content to import. No GitHub Wiki URLs were changed. The additional requirements placeholder supplied no extra instructions.
 

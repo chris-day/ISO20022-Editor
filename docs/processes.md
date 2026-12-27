@@ -14,11 +14,11 @@ Right-click an owning folder or its empty placeholder and choose the applicable 
 
 ## Seven forms, one draft
 
-Use a local copy of DemoBP-BT-Dump.iso20022.xml with Active Mode and acmt.007.001.02 available. Create a process and two roles, add a transaction and two participants, then define a transmission, a choreography and a private transport mode. Keep all seven steps in the same workspace and repository.
+Work in a copy of ISO20022_corpus_draft_v2.4.0.iso20022. Recreate the first current-account delivery under CreditEntryPractice. Use the same workspace for all seven forms. The role names and transport settings are training values. Leave Credit Entry unchanged.
 
-![AccountOpeningPractice in Model Explorer after the seven steps. The process owns two roles and one transaction.](images/processes.png)
+![CreditEntryPractice in Model Explorer after the seven steps. The process owns two roles and one transaction.](images/processes.png)
 
-*AccountOpeningPractice in Model Explorer after the seven steps. The process owns two roles and one transaction.*
+*CreditEntryPractice in Model Explorer after the seven steps. The process owns two roles and one transaction.*
 
 ## Related topics
 

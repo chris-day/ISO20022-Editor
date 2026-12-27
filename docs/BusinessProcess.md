@@ -14,19 +14,19 @@ Use Details → MDR Part 1 — review and edit… to check progress. To carry mu
 
 ## Worked example 1 of 7 · Start a practice process
 
-A customer wants a bank to open a current account. Use a disposable copy of DemoBP-BT-Dump.iso20022.xml. The example values are for training.
+A bank reports a credit to a resident. Create a separate draft in the corpus copy for this single delivery.
 
-1. Right-click the top-level Business Processes folder. Choose Add child → Business Process…. Name the process AccountOpeningPractice.
+1. Right-click the top-level Business Processes folder. Choose Add child → Business Process…. Name the process CreditEntryPractice.
 
-2. Enter the definition “An applicant asks a bank to open an account.” Add a current-account example. Set Trigger to “The applicant submits a signed request.”
+2. Enter the definition “A bank reports an incoming payment to a resident.” Add a current-account example. Set Trigger to “An incoming payment is credited.”
 
-3. For Preconditions enter “The applicant has supplied identification.” For Outcome enter “The bank receives the request for review.” Choose Save Draft.
+3. For Preconditions enter “The resident holds a current account.” For Outcome enter “The resident receives a statement.” Choose Save Draft.
 
-**Check your work.** Expand AccountOpeningPractice [Draft]. Business Roles and Business Transactions should both be available. The generated XMI IDs in your copy will differ.
+**Check your work.** Expand CreditEntryPractice [Draft]. Business Roles and Business Transactions should both be available. The generated XMI IDs in your copy will differ.
 
-![The process narrative records what starts the request and what has happened at the end.](images/BusinessProcess.png)
+![The trigger is the incoming credit. The outcome is delivery of the statement.](images/BusinessProcess.png)
 
-*The process narrative records what starts the request and what has happened at the end.*
+*The trigger is the incoming credit. The outcome is delivery of the statement.*
 
 **Next** · [Worked example 2 of 7 · Define the two responsibilities](BusinessRole.md)
 

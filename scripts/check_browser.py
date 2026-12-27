@@ -112,20 +112,24 @@ def check(page, base):
       return [image.naturalWidth, image.naturalHeight]
     }""") == [57, 38]
     page.locator("button.md-search__button").click()
-    page.locator("input:visible").fill("OpeningTransport")
+    page.locator("input:visible").fill("StatementTransport")
     result = page.locator('a[href*="MessageTransportMode/#worked-example"]:visible').first
     result.wait_for()
     assert result.evaluate("el => !!el.getRootNode().host")
     result.click()
     page.wait_for_url("**/MessageTransportMode/#worked-example*")
     page.wait_for_load_state("networkidle")
-    for slug in ("", "guide/", "BusinessProcess/", "coverage/", "recovery/", "activity/"):
+    for slug in ("", "guide/", "practice/", "BusinessProcess/", "MessageTransmission/", "coverage/", "recovery/", "activity/"):
         page.goto(base + slug, wait_until="networkidle")
         assert not page.locator(".mermaid").count(), "Review new Mermaid renderer and its requests"
         page.locator("article img").evaluate_all("imgs => Promise.all(imgs.map(i=>i.decode()))")
         if slug == "guide/":
             assert page.locator("article table tr").count() == 6
             assert page.locator("article img").count() == 5
+        if slug == "practice/":
+            assert "Credit Entry Through Transit Account" in page.locator("article").inner_text()
+        if slug == "MessageTransmission/":
+            assert "1. Bank → Resident" in page.locator("article").inner_text()
         if slug == "BusinessProcess/":
             assert page.locator("article ol").count() == 2
         for device, w, h in [("desktop", 1360, 900), ("mobile", 390, 844)]:

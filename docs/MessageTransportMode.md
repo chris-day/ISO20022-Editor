@@ -12,15 +12,15 @@ Expand Timing and size, Delivery, Validation and Interaction. Check size and del
 
 ## Worked example 7 of 7 · Customise a shared mode
 
-Create a private variant for SubmitOpeningRequest. These timing and size values are examples for the exercise.
+Create a private variant for ReportCurrentAccountCredit. These timing and size values are examples for the exercise.
 
-1. Right-click Message Transport Mode → Copy and customise…. Name the copy OpeningTransport. Expand Timing and size.
+1. Right-click Message Transport Mode → Copy and customise…. Name the copy StatementTransport. Expand Timing and size.
 
-2. Set Maximum Message Size to 512. The original demo leaves Maximum Clock Variation blank. Enter “5 seconds” and set Message Delivery Window to “60 seconds”. Keep the other settings.
+2. Set Maximum Message Size to 512. Replace Maximum Clock Variation with “5 seconds” and Message Delivery Window with “60 seconds”. Keep the other settings.
 
 3. Check the missing counts in all four sections. Choose Save Draft. Open the process review and inspect Flow… before confirming scope.
 
-**Check your work.** Verify OpeningTransport on the practice transaction and Active Mode on the original. Check the dashboard for any gaps in your copy.
+**Check your work.** Verify StatementTransport on the practice transaction. Bulk Mode should retain its original settings. Check the dashboard for gaps.
 
 ![Copy and customise changes the reference for this transaction and preserves the original shared mode.](images/MessageTransportMode.png)
 

@@ -27,19 +27,29 @@ if Path("Help").exists():
     assert {str(p) for p in Path("Help").rglob("*") if p.is_file()} == {
         p for p in sources if p.startswith("Help/")
     }, "Review changed local help inventory before publication"
+figures = manifest["pdf_figures"]
+assert set(figures) == {t for t in targets if t.startswith("images/") and t.endswith(".png")}
 for src, digest in manifest["sha256"].items():
     if Path(src).is_file():
         assert sha256(Path(src).read_bytes()).hexdigest() == digest, src
     if src.endswith((".png", ".svg", ".pdf")):
+        dest = sources[src]
+        # The updated PDF supersedes screenshots in the original desktop Help.
+        expected = figures[dest]["sha256"] if dest in figures else digest
         for root in (docs, site):
-            assert sha256((root / sources[src]).read_bytes()).hexdigest() == digest, src
+            assert sha256((root / dest).read_bytes()).hexdigest() == expected, dest
 pages = [p for p in targets if p.endswith(".md")]
 ranges = manifest["manual_pages"]
-numbers = []
-for span in ranges:
+manual = []
+for span, topic in ranges.items():
     bounds = list(map(int, span.split("–")))
-    numbers.extend(range(bounds[0], bounds[-1] + 1))
-assert numbers == list(range(1, 46))
+    assert bounds[0] == len(manual) + 1 and bounds[-1] >= bounds[0], span
+    manual.extend([topic] * (bounds[-1] - bounds[0] + 1))
+assert len(manual) == 45
+for image, figure in figures.items():
+    page = figure["page"]
+    assert 1 <= page <= len(manual), page
+    assert f"]({image})" in (docs / manual[page - 1]).read_text(), (page, image)
 assert Counter(ranges.values()) == Counter(set(pages) - {"guide.md"})
 nav = {name: [next(iter(link.values())) for link in links]
        for group in config["nav"] for name, links in group.items()}

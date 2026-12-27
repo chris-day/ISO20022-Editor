@@ -18,7 +18,7 @@ Filter by Gaps, Drafts or Unknown. Double-click a check or choose Next gap. Corr
 
 ## Verify the practice draft
 
-After exercise 7, open AccountOpeningPractice, review the two roles and the transaction, then confirm scope. The demo returned 100% covered, 66/66 checks and 11 pending draft objects. If a check differs, use Gaps and Unknown to inspect it. Counts depend on the source and scope.
+Open CreditEntryPractice and confirm the scope after reviewing the roles and transaction. The single-delivery exercise reached 100% coverage with 66/66 checks, zero gaps and 11 pending drafts. These results apply only to the practice draft.
 
 ![The practice review passed 66 of 66 checks with zero gaps. The 11 draft objects are still pending until applied.](images/coverage.png)
 

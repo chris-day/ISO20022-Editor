@@ -12,9 +12,9 @@ Clear or Remove link changes the reference on the current form. Review the selec
 
 Sender and receiver choices belong to the current transaction. Role choices depend on the process. A missing entry may belong to another owner or another repository. Check the active file and save any newly created dependency first.
 
-![The filter finds two versions of acmt.007. For the exercise choose the second row, AccountOpeningRequestV02, before pressing Select.](images/references.png)
+![Filter for camt.053.001.14. Check the version and select BankToCustomerStatementV14.](images/references.png)
 
-*The filter finds two versions of acmt.007. For the exercise choose the second row, AccountOpeningRequestV02, before pressing Select.*
+*Filter for camt.053.001.14. Check the version and select BankToCustomerStatementV14.*
 
 ## Related topics
 

@@ -1,22 +1,24 @@
-# Walkthrough · add a missing role
+# Walkthrough · Credit Entry
 
-Use a copy of the business-process demo if available. The example uses AccountClosing. The same steps work with another process that has a transaction and participants.
+Extract [models.zip](https://github.com/chris-day/ISO20022-Editor/releases/tag/2.10.0) and copy `ISO20022_corpus_draft_v2.4.0.iso20022` to a writable folder. Open the copy. In this walkthrough you will trace an incoming payment without editing the recorded process.
 
-## Find the gap
+## Find the parent and both branches
 
-1. Use Find in Repository to locate AccountClosing. Expand it in Business Processes → Business Processes. Review Business Roles. A role traced through a participant may belong to another process. Check its owner before adding a local role.
+1. Find Credit Entry in Business Processes. Select Use Case · PlantUML. Payment Processing is its parent. Expand Included processes to find Credit Entry Through Current Account and Credit Entry Through Transit Account.
 
-2. Select AccountClosing and choose MDR Part 1 — review and edit…. Note the role and participant checks. Close the review or keep it beside Selection.
+2. Expand Business Transactions under each child. Open Credit Entry Transaction Reporting (Current Account), then Credit Entry Transaction Reporting (Transit Account). Each child has its own transaction.
 
-## Add and verify
+## Check the roles and deliveries
 
-3. Right-click Business Roles under AccountClosing. Choose Add child → Business Role…. For a practice example enter ClosingRequester and a definition describing who requests closure.
+3. In Participants and Their Roles, check both transactions. Bank maps to Financial Institution / Bank and Resident maps to Resident. Select a participant and use Participant Trace to verify the role belongs to the correct child.
 
-4. Choose Save Draft. Verify that the role appears beneath this process. Assign it to a participant only when the business scenario supports that assignment. Inspect the proposed replacement before confirming.
+4. In Sequence · PlantUML, compare the two branches. The current account has five transmissions. The transit account has six, with CustomerCreditTransferInitiation at position 3.
 
-5. Reopen the review. Filter by Drafts and inspect the role. Check Use Case · PlantUML and the transaction’s Participants and Their Roles. A new role alone does not resolve a missing participant link.
+5. For the current account, open Communication · PlantUML. Filter Sender to Bank. The three matches are 1, 3 and 5. Select BankToCustomerStatement and follow its definition to camt.053.001.14.
 
-6. Use Draft HTML… to check the report. Close and reopen the same source in the same workspace to verify recovery. Keep the exercise in the test copy.
+6. Both branches have transactions, participants and linked roles. This is structural completeness. The corpus uses a placeholder transport mode. The seven exercises use a separate draft to demonstrate full MDR Part 1 coverage.
+
+**Next** · [Start a practice process](BusinessProcess.md)
 
 ## Related topics
 

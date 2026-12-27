@@ -22,7 +22,7 @@ Focus the Editor tree, form or review control first. Use Help → Help for Curre
 
 ## One transport setting is missing
 
-Expand Timing and size in step 7. For the training example, enter “5 seconds” for Maximum Clock Variation and “60 seconds” for Message Delivery Window. Save the form, then check the dashboard again. Choose real values only from the applicable business requirements.
+To reproduce this warning, clear Maximum Clock Variation on the private copy in step 7. Restore “5 seconds” and set Message Delivery Window to “60 seconds”. Save the form and check the dashboard again. Choose real values only from the applicable business requirements.
 
 ## Diagnose a missing transport setting
 

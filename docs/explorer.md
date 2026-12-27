@@ -12,7 +12,7 @@ Choose ISO 20022 → Preferences → Model Explorer. Select Content only to hide
 
 ## Find an object
 
-Enter a name, message identifier such as acmt.007, XMI ID or Ecore type in Find in Repository. Press Enter. Combine words to narrow the result. An exact identifier helps distinguish similarly named objects. Results belong to the active repository.
+Enter a name, message identifier such as camt.053, XMI ID or Ecore type in Find in Repository. Press Enter. Combine words to narrow the result. An exact identifier helps distinguish similarly named objects. Results belong to the active repository.
 
 ## Choose a tab
 
