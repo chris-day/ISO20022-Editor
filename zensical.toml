@@ -1,0 +1,94 @@
+[project]
+site_name = "ISO 20022 Editor"
+site_description = "Illustrated manual for ISO 20022 Editor 2.10.0. Explore repositories, edit business processes and verify MDR Part 1 reports."
+site_url = "https://chris-day.github.io/ISO20022-Editor/"
+repo_url = "https://github.com/chris-day/ISO20022-Editor"
+copyright = 'ISO 20022 Editor · <a href="https://github.com/chris-day/ISO20022-Editor/blob/main/LICENSE">CC BY-NC 4.0</a> · <a href="#__consent">Change cookie settings</a>'
+nav = [
+  { "Overview" = [
+    { "User manual" = "index.md" },
+    { "From draft to report" = "guide.md" },
+  ] },
+  { "Getting started" = [
+    { "Start here" = "start.md" },
+    { "Open and switch repositories" = "repository.md" },
+    { "Walkthrough · add a missing role" = "practice.md" },
+    { "Keyboard and accessibility" = "shortcuts.md" },
+  ] },
+  { "Explore the model" = [
+    { "Search and navigate" = "explorer.md" },
+    { "Inspect and copy Details" = "details.md" },
+    { "Business model and data types" = "dictionary.md" },
+    { "Business Component class diagrams" = "components.md" },
+    { "Metamodel and Ecore" = "metamodel.md" },
+    { "Messages and versions" = "messages.md" },
+    { "Data Mapping & Lineage" = "lineage.md" },
+    { "Sirius views, tables and printing" = "sirius.md" },
+  ] },
+  { "Create and edit" = [
+    { "Processes and relationships" = "processes.md" },
+    { "Create a Business Process" = "BusinessProcess.md" },
+    { "Add or assign a Business Role" = "BusinessRole.md" },
+    { "Create a Business Transaction" = "BusinessTransaction.md" },
+    { "Participants and occurrence bounds" = "Participant.md" },
+    { "Route a Message Transmission" = "MessageTransmission.md" },
+    { "Link a Message Choreography" = "MessageChoreography.md" },
+    { "Choose a transport mode" = "MessageTransportMode.md" },
+    { "Choose a reference" = "references.md" },
+  ] },
+  { "Review and validate" = [
+    { "MDR Part 1 completeness" = "coverage.md" },
+    { "Edit in the review window" = "editing.md" },
+    { "Save, resume and discard drafts" = "drafts.md" },
+    { "Apply, promote and save a copy" = "promotion.md" },
+    { "Inspect message flow" = "flow.md" },
+  ] },
+  { "Diagrams and reports" = [
+    { "PlantUML, zoom and export" = "diagrams.md" },
+    { "Use-case diagrams" = "usecase.md" },
+    { "Activity diagrams" = "activity.md" },
+    { "Sequence diagrams" = "sequence.md" },
+    { "Communication diagrams" = "communication.md" },
+    { "Live Picto preview" = "picto.md" },
+    { "Export an illustrated report" = "reports.md" },
+  ] },
+  { "Reference" = [
+    { "Troubleshooting and recovery" = "recovery.md" },
+    { "Glossary and file formats" = "glossary.md" },
+  ] },
+]
+
+[project.theme]
+favicon = "assets/images/favicon.png"
+logo = "assets/images/favicon.png"
+font = false
+features = ["navigation.footer"]
+
+[project.extra]
+generator = false
+
+[project.extra.consent]
+title = "Cookie settings"
+description = "This manual stores your choice in this browser. Choose Manage settings to enable GitHub repository statistics. Accept saves only the selected options. GitHub can then see your IP address. Search and reading work without this option."
+actions = ["accept", "reject", "manage"]
+
+[project.extra.consent.cookies]
+github.name = "GitHub repository statistics"
+github.checked = false
+
+[project.plugins.search]
+
+[project.plugins.llmstxt.sections]
+"Overview" = ["index.md", "guide.md"]
+"Getting started" = ["start.md", "repository.md", "practice.md", "shortcuts.md"]
+"Explore the model" = ["explorer.md", "details.md", "dictionary.md", "components.md", "metamodel.md", "messages.md", "lineage.md", "sirius.md"]
+"Create and edit" = ["processes.md", "BusinessProcess.md", "BusinessRole.md", "BusinessTransaction.md", "Participant.md", "MessageTransmission.md", "MessageChoreography.md", "MessageTransportMode.md", "references.md"]
+"Review and validate" = ["coverage.md", "editing.md", "drafts.md", "promotion.md", "flow.md"]
+"Diagrams and reports" = ["diagrams.md", "usecase.md", "activity.md", "sequence.md", "communication.md", "picto.md", "reports.md"]
+"Reference" = ["recovery.md", "glossary.md"]
+
+[project.markdown_extensions.sane_lists]
+[project.markdown_extensions.attr_list]
+[project.markdown_extensions.tables]
+[project.markdown_extensions.toc]
+permalink = true

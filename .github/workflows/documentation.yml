@@ -1,0 +1,68 @@
+name: Documentation
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      deploy:
+        description: Publish the verified site to GitHub Pages from main
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+      - name: Install locked tools
+        run: |
+          python -m venv .venv
+          .venv/bin/python -m pip install --no-deps -r requirements-docs.txt -r requirements-docs-browser.txt
+          .venv/bin/python -m pip check
+          .venv/bin/playwright install --with-deps --only-shell chromium
+      - name: Build documentation
+        run: .venv/bin/zensical build --clean --strict
+      - name: Verify site and exports
+        run: .venv/bin/python scripts/check_docs.py
+      - name: Verify browser behavior
+        run: .venv/bin/python scripts/check_browser.py
+      - name: Keep verification evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: documentation-verification
+          path: verification/
+          retention-days: 7
+
+      - name: Upload verified Pages site
+        if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.deploy
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: site/
+
+  deploy:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.deploy
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy verified site to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,10 +1,10 @@
-# ISO20022-Editor
-ISO20022-Editor using Eclipse with the Sirius Framework
+# ISO 20022 Editor
 
-Download the latest version from https://github.com/chris-day/ISO20022-Editor/releases
+An Eclipse and Sirius desktop editor for Windows, Linux and macOS. Explore the ISO 20022 Business Model, Data Dictionary, Business Processes and Message Definitions. Search and trace relationships, copy field values, edit recoverable drafts and inspect interactive Sirius and PlantUML diagrams.
 
-ISO 20022 Editor provides an integrated environment for exploring, analysing and maintaining the ISO 20022 Business Model, Data Dictionary, Business Processes and Message Definitions. It supports repository search, relationship navigation, data mapping and lineage, editable process drafts, focused child creation, copyable field values and interactive Sirius and PlantUML diagrams.
+The live MDR Part 1 dashboard identifies gaps and validates changes. At 100% confirmed coverage, review eligible changes for promotion to Provisionally Registered. Generate illustrated HTML and Markdown reports with use-case, activity, sequence and communication diagrams.
 
-The Editor includes a live MDR Part 1 completeness dashboard, validation, gap identification, draft recovery and promotion to Provisionally Registered at 100% coverage. It generates illustrated HTML and Markdown reports with use-case, activity, sequence and communication diagrams. Version 2.5.0 introduced Business Process creation and interactive Business Component and Metamodel class diagrams, including inheritance, associations, multiplicities, navigation, zoom and SVG/PNG export. Available for Windows, Linux and macOS.
-
-Includes the ISO20022_corpus_draft_v2.4.0.iso20022
+- [Download releases and models](https://github.com/chris-day/ISO20022-Editor/releases)
+- [Illustrated manual on GitHub Pages](https://chris-day.github.io/ISO20022-Editor/) · [Read in the repository](docs/index.md) · [Download the PDF](docs/UserManual.pdf)
+- [Build and verify the documentation](DOCUMENTATION.md)
+- [License](LICENSE)

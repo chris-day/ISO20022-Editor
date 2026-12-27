@@ -24,3 +24,9 @@ hs_err_pid*
 replay_pid*
 # ISO 200022 Editor Help material from build
 Help/
+# Python virtual environment
+.venv/
+/site/
+/.cache/
+/verification/
+__pycache__/
